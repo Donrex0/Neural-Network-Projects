@@ -1,0 +1,23 @@
+{
+  "unique_comments": 370,
+  "unique_ids": 370,
+  "video_count": 7,
+  "date_min": "2021-04-14T16:21:22Z",
+  "date_max": "2026-11-27T11:31:53Z",
+  "source_types": {
+    "public_youtube_comment_api": 370
+  },
+  "comments_by_video": {
+    "-3zqh1HzO6Y": 299,
+    "7SKha7Itl30": 19,
+    "s5XlBV5-KHg": 16,
+    "-qNr5sDwjdY": 14,
+    "CzQnan4iaIc": 10,
+    "xraux1bGoHo": 8,
+    "oIlniIXZF9A": 4
+  },
+  "text_empty": 0,
+  "contains_url_placeholder": 4,
+  "contains_phone_placeholder": 0,
+  "note": "These are public YouTube comments collected through the YouTube API. They are genuine platform comments, but they are not automatically customer reviews, mobile-money complaints, or job adverts. The language screening file is preliminary and is not gold-standard annotation."
+}

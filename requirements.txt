@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+transformers>=4.40
+tokenizers>=0.19
+datasets>=2.18
+matplotlib>=3.8
+emoji>=2.10
+joblib>=1.3

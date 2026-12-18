@@ -1,0 +1,5 @@
+tokenizer,requested_vocab_size,actual_vocab_size,heldout_sentences,token_count,word_count,fertility_tokens_per_word
+kamtok_bpe_1000,1000.0,1000,2000,52757,39631,1.3312053695339507
+kamtok_bpe_4000,4000.0,4000,2000,45680,39631,1.1526330397920819
+kamtok_bpe_8000,8000.0,4040,2000,45661,39631,1.1521536171179128
+xlm_roberta_base,,250002,2000,54737,39631,1.3811662587368474

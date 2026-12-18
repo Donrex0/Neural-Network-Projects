@@ -1,0 +1,10 @@
+{
+  "unique_comments": 370,
+  "heldout_comments": 100,
+  "training_comments": 270,
+  "training_vocabulary_size": 2396,
+  "required_handbook_comments": 500,
+  "handbook_target_met": false,
+  "language_labels_are_ground_truth": false,
+  "transformer_comparison": "not run in this minimal environment; install requirements and use full-study mode after annotation"
+}
